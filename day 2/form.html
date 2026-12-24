@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form Page</title>
+    <link rel="stylesheet" href="">
+
+    
+</head>
+<body>
+    <header>
+            <h1>Internship Form Submission</h1>
+        </header>
+    <main>
+        <form action="#" method="post" onsubmit="return confirm('Are you sure you want to submit?');" onsubmit="">        <fieldset>
+            <legend><strong>Personal Details </strong></legend>
+                <label for="name">fullname</label>
+                <input type="text" name="name" id="name" placeholder="firstname middlename  lastname" ><br>
+
+                <label for="pass">password</label>
+                <input type="password" name="pass" id="pass" placeholder="Enter your passord"><br>
+
+                <label for="mail">email</label>
+                <input type="email" name="mail" id="mail" placeholder="name@gmail.com"><br>
+
+                <label>Age</label><input type="number" id="age" min="18" max="60"><br>
+
+                <label for="Number">Number</label>
+                <input type="number" name="number" id="number" placeholder="92*******54"><br>
+
+                <label for="portfolio">Portfolio URL</label>
+                <input type="url" name="portfolio" id="portfolio" placeholder="https://example.com">
+
+                <br>
+
+            
+                <label for="dob">Date of Birth</label>
+                <input type="date" name="dob" id="dob">
+                <br>
+
+                <label for="time">Preferred Time</label>
+                <input type="time" name="time" id="time">
+                <br>
+
+            
+
+        </fieldset>
+
+        <fieldset>
+            <legend><strong>Technicall Skill</strong></legend>
+            <label for="Skill">html</label><input type="checkbox" name="skill" id="skill">
+            <label for="Skill">css</label><input type="checkbox" name="skill" id="skill">
+            <label for="Skill">js</label><input type="checkbox" name="skill" id="skill">
+            <label for="Skill">node</label><input type="checkbox" name="skill" id="skill">
+
+
+            
+
+        </fieldset>
+        <fieldset>
+            <legend><strong>Study Level</strong></legend>
+            <legend>study level</legend>
+                <label for="level">begineer</label>
+                <input type="radio" name="level" value="begineer"><br>
+                <label for="level">intermediate</label>
+                <input type="radio" name="level" value="intermediate"><br>
+        </fieldset>
+        
+    
+        <fieldset>
+            <legend><strong>Language </strong></legend>
+            <label for="language">Language</label><br>
+            <select name="language" id="language" size="0" multipl>
+                <option value="english">english</option>
+                <option value="hindi">Hindi</option>
+                <option value="marathi">marathi</option>
+                <option value="tamil">tamil</option>
+                <option value="gujarti">gujrati</option>
+
+                </select>
+
+        </fieldset>
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+        
+
+
+
+       
+
+</form>
+
+
+
+    </main>
+</body>
+</html>
